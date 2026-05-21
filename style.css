@@ -1,0 +1,38 @@
+@import url('https://fonts.cdnfonts.com/css/qwinkwell');
+
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightblue;
+    color: pink;
+    font-family: 'Qwinkwell', sans-serif;
+    height: 100vh;
+}
+.counter_container{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 250px auto;
+    justify-content: space-between;
+    width: 350px;
+    background-color: rgb(123, 12, 31);
+    border-radius: 20px;
+    padding: 20px 30px;
+    box-shadow: 10px 10px 100px darkorchid;
+}
+.btn{
+    font-size: 100px;
+    background: none;
+    border: none;
+    font-weight: bold;
+}
+.ctr_data{
+    font-size: 100px;
+    font-weight: bold;
+
+}
+                                                
+                
